@@ -17,7 +17,7 @@ require (
 	github.com/micromdm/plist v0.4.0
 	github.com/smallstep/pkcs7 v0.2.3
 	golang.org/x/crypto v0.58.0
-	golang.org/x/sys v0.49.0
+	golang.org/x/sys v0.51.0
 	howett.net/plist v1.0.1
 	modernc.org/sqlite v1.61.0
 )
