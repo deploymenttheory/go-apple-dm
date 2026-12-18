@@ -340,6 +340,28 @@
       "nativePlan": "Requires a reviewed signed provider and test endpoint; verify filtering and removal in the disposable VM."
     },
     {
+      "source": "declarative/status/account.list.exchange.yaml",
+      "boundaries": [
+        {
+          "path": "payload.account.list.exchange.status_value.graph-migration-state",
+          "kind": "introduced",
+          "version": "27.3"
+        },
+        {
+          "path": "payload.account.list.exchange.status_value.graph-support",
+          "kind": "introduced",
+          "version": "27.3"
+        },
+        {
+          "path": "payload.account.list.exchange.status_value.protocol-type",
+          "kind": "introduced",
+          "version": "27.3"
+        }
+      ],
+      "fixtures": [],
+      "nativePlan": "Pending review: recorded from the pinned schema without a native test plan."
+    },
+    {
       "source": "declarative/status/app.managed.list.yaml",
       "boundaries": [
         {
